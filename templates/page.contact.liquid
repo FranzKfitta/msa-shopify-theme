@@ -1,0 +1,39 @@
+
+{% comment %}
+  M/SA Paris - Contact page template
+{% endcomment %}
+
+<main class="container mx-auto px-4 py-16">
+  <h1 class="font-serif text-4xl md:text-5xl text-center mb-12">
+    {{ page.title | escape }}
+  </h1>
+
+  {%- if page.content != blank -%}
+    <div class="msa-contact-content text-left text-foreground max-w-2xl mx-auto">
+      {{ page.content }}
+    </div>
+  {%- endif -%}
+</main>
+
+<style>
+  .msa-contact-content {
+    line-height: 1.7;
+  }
+
+  .msa-contact-content h2 {
+    font-size: 1.4rem;
+    font-weight: 500;
+    margin-top: 2rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .msa-contact-content p {
+    margin-bottom: 1rem;
+  }
+
+  .msa-contact-content a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+</style>
